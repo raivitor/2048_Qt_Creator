@@ -19,3 +19,7 @@
 *.exe
 *.out
 *.app
+
+# Local Qt Creator settings and build output
+*.pro.user*
+/build/
